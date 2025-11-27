@@ -1,0 +1,98 @@
+body {
+  font-family: "Segoe UI", Tahoma;
+  direction: rtl;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #004c7f;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+nav {
+  background: #023e5a;
+  padding: 0.7rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 2rem;
+}
+
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+  color: #004c7f;
+}
+
+.image {
+  width: 100%;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stat {
+  flex: 1 1 200px;
+  background: #e1eefc;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Accordion */
+.accordion-header {
+  background: #f0f0f0;
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.accordion-item {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.3s ease;
+  padding: 0 1rem;
+}
+
+.accordion-content.open {
+  max-height: 500px;
+  padding: 1rem;
+}
+
+footer {
+  background: #004c7f;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
